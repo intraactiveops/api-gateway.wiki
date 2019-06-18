@@ -55,6 +55,7 @@ this.apiRequest('user/create', param, (response) => {
 })
 ```
 ## Retrieve
+`<api-resource>/retrieve`
 Retrieve API follows the concept of _what-you-want-is-what-you-get_. This simply means that you have to specify the data or database table columns you want to get. For example, if you want the username, and first name, then you can specify it in request parameter.
 
 Retrieve Parameter has for request parameter options:
@@ -121,6 +122,7 @@ let param = {
 ```
 
 ## Update
+`<api-resource>/update`
 Updating entry is just the same as creating data except that you have to specify the id of the entry to be updated.
 
 ```javascript
@@ -155,5 +157,15 @@ let param = {
     year_ended: '20010',
     school: 'University of America'
   }]
+}
+```
+## Update
+`<api-resource>/delete`
+
+To delete an entry, just send parameter id.
+
+```javascript
+let param = {
+  id: 1
 }
 ```
