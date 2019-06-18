@@ -4,13 +4,17 @@ API Gateway enables microservice architecture in the API Resources. The Gateway 
 
 ## Installation
 ### Prerequisite
-Before proceeding to installation, you must installed [PHP Compose](https://getcomposer.org/)
+Before proceeding to installation, you must installed [PHP Composer](https://getcomposer.org/)
+
+Also make sure to copy .env.example and rename it to .env. Then change the database configuration.
+
 This project uses Laravel framework. Follow the steps for the basic installation:
 1. composer install
 2. composer dump-autoload
 3. composer update
 4. php artisan key:generate
+6. php artisan vendor:publish --provider="Barryvdh\Cors\ServiceProvider"
+7. php artisan jwt:secret
 5. php artisan config:cache
 6. php artisan migrate
 7. php artisan db:seed
-8.
