@@ -12,4 +12,10 @@ let param = {
   email: 'john@yahoo.com',
   password: 'johnthedoer'
 }
+
+this.apiRequest('user/create', param, (response) => {
+  console.log(response[data']) // the output is: {id: 1}
+}, (erroResponse) => {
+  // Error Handling here
+})
 ```
