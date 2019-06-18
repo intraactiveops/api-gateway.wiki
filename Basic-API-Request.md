@@ -54,3 +54,5 @@ this.apiRequest('user/create', param, (response) => {
   // Error Handling here
 })
 ```
+## Retrieve
+Retrieve API follows the concept of _what-you-want-is-what-you-get_. 
