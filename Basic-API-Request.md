@@ -55,4 +55,42 @@ this.apiRequest('user/create', param, (response) => {
 })
 ```
 ## Retrieve
-Retrieve API follows the concept of _what-you-want-is-what-you-get_. 
+Retrieve API follows the concept of _what-you-want-is-what-you-get_. This simply means that you have to specify the data or database table columns you want to get. For example, if you want the username, and first name, then you can specify it in request parameter.
+
+Retrieve Parameter has for request parameter options:
+- Select - specify the data to be retrieved. The value can be recursive. This is required parameter
+- Condition - specify the condition
+- Order - sort the result
+- Limit - adds a limit in query
+- Offset - adds an offset in the query. You can combine limit and offset to implement pagination
+
+
+### Select
+Select accepts an object of what data to retrieve. 
+#### Simple Select
+The sample parameter below is a simple retrieve parameter.
+```javascript
+let param = {
+  0: 'username',
+  1: 'email'
+}
+```
+#### Select with child and/or children
+
+```javascript
+let param = {
+  0: 'username',
+  1: 'email',
+  user_basic_information: {
+    select: {
+      0: 'first_name'
+    }
+  },
+  user_educational_background: {
+    select: {
+      0: 'school'
+    }
+  }
+}
+```
+The example above retrieves username, email, first name in user basic information and school in user_educational_background. If the table is a child, the return is an object, if its a children, the return is an array.
