@@ -119,3 +119,41 @@ let param = {
   }]
 }
 ```
+
+## Update
+Updating entry is just the same as creating data except that you have to specify the id of the entry to be updated.
+
+```javascript
+
+let param = {
+ id: 1
+ userame: 'johndoe'
+}
+```
+
+### Updating entry with child or children
+To update a child, just specify the id
+```javascript
+let param = {
+  user_basic_information: {
+    id: 1,
+    first_name: 'Johnny'
+  }
+}
+```
+To update a children, just add the id. To delete a children, add `delete:true` data. If you want to add more children entry, just add a data that has no id value.
+```javascript
+let param = {
+  user_education_background: [{
+    id: 1, // this will update the entry with id 1
+    year_started: '2006'
+  }, {
+    id: 2, // this will delete the entry with id 2
+    delete: true
+  }, {
+    year_started: '2007', // a new entry will be inserted
+    year_ended: '20010',
+    school: 'University of America'
+  }]
+}
+```
