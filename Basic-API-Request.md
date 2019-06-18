@@ -99,3 +99,23 @@ let param = {
 ```
 The example above retrieves username, email, first name in user basic information and school in user_educational_background. If the table is a child, the return is an object, if its a children, the return is an array. Notice also that select accepts the same data as the parameter. Therefore you can sort, limit, offset and add condition in your _Select_ parameter.
 
+### Condition
+Condition Parameter accepts an array of condition. It accepts all basic condition operator such as =, <, >, and like. The default conditional clause is =.
+
+The example below retrieve all the username where the email has "yahoo.com" and the last name is "Doe"
+
+```javascript
+let param = {
+  select: {
+    0: 'username'
+  },
+  condition: [{
+    column: 'email',
+    clause: 'like',
+    value: '%yahoo.com%'
+  }, {
+    column: 'user_basic_information.last_name',
+    value: 'doe'
+  }]
+}
+```
