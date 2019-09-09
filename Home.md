@@ -8,6 +8,9 @@ Before proceeding to installation, you must installed [PHP Composer](https://get
 
 Also make sure to copy .env.example and rename it to .env. Then change the database configuration.
 
+Before installing, make to clone the submodules
+`git submodule update --init --recursive`
+
 This project uses Laravel framework. Follow the steps for the basic installation:
 1. composer install
 2. composer dump-autoload
@@ -18,3 +21,6 @@ This project uses Laravel framework. Follow the steps for the basic installation
 5. php artisan config:cache
 6. php artisan migrate
 7. php artisan db:seed
+
+To update sumodule use the following command:
+`git pull --recurse-submodules`
