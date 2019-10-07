@@ -1,2 +1,2 @@
 # Upload Profile Picture
-Always check that env() is working in UserProfilePicture
+If cannot upload photo, always check that env() is working in UserProfilePicture
