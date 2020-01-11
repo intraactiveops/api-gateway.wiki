@@ -6,7 +6,7 @@ API Gateway enables microservice architecture in the API Resources. The Gateway 
 ### Prerequisite
 Before proceeding to installation, you must installed [PHP Composer](https://getcomposer.org/)
 
-Also make sure to copy .env.example and rename it to .env. Then change the database configuration.
+Also make sure to copy env_example and rename it to .env. Then change the database configuration. Note: if you dont find the env_example, it is probably hidden by your IDE because it has no extension
 
 Before installing, make to clone the submodules
 `git submodule update --init --recursive`
