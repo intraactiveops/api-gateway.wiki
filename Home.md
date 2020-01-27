@@ -8,7 +8,7 @@ Before proceeding to installation, you must install [PHP Composer](https://getco
 
 Also make sure to copy env_example and rename it to .env. Then change the database configuration. Note: if you dont find the env_example, it is probably hidden by your IDE because it has no extension
 
-Before installing, make to clone the submodules
+Before installing, make sure to clone the submodules
 `git submodule update --init --recursive`
 
 This project uses Laravel framework. Follow the steps for the basic installation:
